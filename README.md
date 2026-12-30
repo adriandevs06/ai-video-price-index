@@ -3,7 +3,7 @@
 What AI video models cost per second of video, checked by hand against each model maker's own pricing page and updated monthly.
 Covers Seedance, Kling, Veo, Wan and Gemini Omni.
 
-- `prices.csv`: the current edition (checked December 2, 2026)
+- `prices.csv`: the current edition (checked December 30, 2026)
 - `history.csv`: every edition so far
 - Live page with sources, method and cost per finished ad: https://hadriasystems.com/ai-video-price-index
 

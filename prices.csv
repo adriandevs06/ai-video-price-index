@@ -1,0 +1,17 @@
+model,setting,official_usd_per_second,official_source,our_pipeline_api_usd_per_second,typical_credit_studio_usd_per_second,typical_per_video_tool_usd_per_second,checked,notes
+Seedance 2.5,720p,$0.231,https://docs.byteplus.com/en/docs/modelark/model-pricing,$0.21,$0.344,$1.192,2026-12-02,Priced per token; 1280x720 at 24 fps
+Seedance 2.5,1080p,$0.569,https://docs.byteplus.com/en/docs/modelark/model-pricing,$0.52,,,2026-12-02,
+Seedance 2.5 Flash,720p,$0.15,https://docs.byteplus.com/en/docs/modelark/model-pricing,$0.185,,,2026-12-02,
+Seedance 2.0,720p,$0.15,https://docs.byteplus.com/en/docs/modelark/model-pricing,$0.15,$0.295,$0.82,2026-12-02,
+Seedance 2.0,1080p,$0.37,https://docs.byteplus.com/en/docs/modelark/model-pricing,$0.40,,,2026-12-02,
+Kling 3.0,"720p, no audio",$0.084,https://kling.ai/document-api/pricing/base/video,$0.09,,,2026-12-02,
+Kling 3.0,"720p, with audio",$0.126,https://kling.ai/document-api/pricing/base/video,$0.13,,,2026-12-02,
+Kling 3.0,"1080p, with audio",$0.168,https://kling.ai/document-api/pricing/base/video,$0.17,,,2026-12-02,
+Kling 4.0,720p,$0.157,https://kling.ai/document-api/pricing/base/video,$0.135,,,2026-12-02,New this month
+Veo 3.1,"720p or 1080p, with audio",$0.40,https://cloud.google.com/model-garden/pricing,$0.40,,,2026-12-02,"Google Cloud only since the Gemini API preview closed on Oct 22, 2026"
+Veo 3.1,"720p or 1080p, no audio",$0.20,https://cloud.google.com/model-garden/pricing,$0.20,,,2026-12-02,
+Veo 3.1 Fast,"720p, with audio",$0.10,https://cloud.google.com/model-garden/pricing,$0.10,,,2026-12-02,
+Veo 3.1 Lite,"720p, with audio",$0.05,https://cloud.google.com/model-garden/pricing,$0.05,,,2026-12-02,
+Wan 3.0,720p,$0.10,https://www.alibabacloud.com/help/en/model-studio/model-pricing,$0.07,,,2026-12-02,List price. Alibaba's pricing page now shows list prices only and points to its console for promotions; the 30%-off price listed on November 30 ($0.07) is no longer shown there
+Gemini Omni 1.2 Flash,"720p, with audio",$0.070,https://aistudio.google.com/docs/pricing,$0.044,,,2026-12-02,"5,792 tokens a second at $12 per 1M output tokens"
+Flash talking-video model,10-second clips,,,$0.04,,,2026-12-02,"A talking-to-camera model on the API our pipelines run on, not a model maker's API"
